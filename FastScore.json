@@ -1,0 +1,12 @@
+{
+  "id": "FastScore",
+  "name": "Fast Score",
+  "display_name": "Fast Score",
+  "author": ["dobrodeetel"],
+  "description": "Skips the long hand-scoring animation without changing anything in the game: a Skip button after you play a hand, an automatic skip after a few seconds, or always. Every effect (money, DNA copies, retriggers) still happens. Settings are in this mod's Config tab.",
+  "prefix": "fscore",
+  "main_file": "FastScore.lua",
+  "priority": 0,
+  "badge_colour": "E8A33D",
+  "version": "1.0.0"
+}
